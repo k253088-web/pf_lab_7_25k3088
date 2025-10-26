@@ -14,7 +14,7 @@ int main() {
         scanf("%d", &arr[i]);
     }
 
-    // Check for duplicates
+  
     for (i = 0; i < size; i++) {
         for (j = i + 1; j < size; j++) {
             if (arr[i] == arr[j]) {
@@ -36,3 +36,4 @@ int main() {
 
     return 0;
 }
+
